@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FullView</class>
+ <widget class="QMainWindow" name="FullView">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>960</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Товары</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="vl">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="topbar">
+      <property name="styleSheet">
+       <string>background:#1a1a2e;</string>
+      </property>
+      <layout class="QHBoxLayout">
+       <property name="leftMargin">
+        <number>20</number>
+       </property>
+       <property name="topMargin">
+        <number>12</number>
+       </property>
+       <property name="rightMargin">
+        <number>20</number>
+       </property>
+       <property name="bottomMargin">
+        <number>12</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="label">
+         <property name="styleSheet">
+          <string>color:white;font-size:18px;font-weight:bold;</string>
+         </property>
+         <property name="text">
+          <string>👟 ShoeShop</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QLabel" name="lbl_role">
+         <property name="styleSheet">
+          <string>color:#a0a8c0;font-size:13px;</string>
+         </property>
+         <property name="text">
+          <string>Роль</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="toolbar">
+      <property name="styleSheet">
+       <string>background:white;border-bottom:1px solid #eee;</string>
+      </property>
+      <layout class="QHBoxLayout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <property name="leftMargin">
+        <number>16</number>
+       </property>
+       <property name="topMargin">
+        <number>10</number>
+       </property>
+       <property name="rightMargin">
+        <number>16</number>
+       </property>
+       <property name="bottomMargin">
+        <number>10</number>
+       </property>
+       <item>
+        <widget class="QLineEdit" name="line">
+         <property name="styleSheet">
+          <string>padding:8px;border:1px solid #ddd;border-radius:6px;min-width:180px;</string>
+         </property>
+         <property name="placeholderText">
+          <string>🔍 Поиск по названию или артикулу...</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="combo_supplier">
+         <property name="styleSheet">
+          <string>padding:7px;border:1px solid #ddd;border-radius:6px;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="combo_manuf">
+         <property name="styleSheet">
+          <string>padding:7px;border:1px solid #ddd;border-radius:6px;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="combo_cat">
+         <property name="styleSheet">
+          <string>padding:7px;border:1px solid #ddd;border-radius:6px;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="combo_sort">
+         <property name="styleSheet">
+          <string>padding:7px;border:1px solid #ddd;border-radius:6px;</string>
+         </property>
+         <item>
+          <property name="text">
+           <string>Цена вверх</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Цена вниз</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Название А-Я</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Остаток вверх</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item>
+        <spacer>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>10</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_add">
+         <property name="styleSheet">
+          <string>background:#27ae60;color:white;border-radius:6px;padding:8px 14px;font-weight:bold;</string>
+         </property>
+         <property name="text">
+          <string>+ Добавить</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_edit">
+         <property name="styleSheet">
+          <string>background:#2980b9;color:white;border-radius:6px;padding:8px 14px;font-weight:bold;</string>
+         </property>
+         <property name="text">
+          <string>Изменить</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_del">
+         <property name="styleSheet">
+          <string>background:#e74c3c;color:white;border-radius:6px;padding:8px 14px;font-weight:bold;</string>
+         </property>
+         <property name="text">
+          <string>Удалить</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="out">
+         <property name="text">
+          <string>Выйти</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="styleSheet">
+       <string>background:#f5f6fa;border:none;</string>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>960</width>
+         <height>598</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string>background:#f5f6fa;</string>
+       </property>
+       <layout class="QVBoxLayout" name="cardsLayout">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <property name="leftMargin">
+         <number>12</number>
+        </property>
+        <property name="topMargin">
+         <number>12</number>
+        </property>
+        <property name="rightMargin">
+         <number>12</number>
+        </property>
+        <property name="bottomMargin">
+         <number>12</number>
+        </property>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

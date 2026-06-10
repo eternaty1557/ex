@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProductForm</class>
+ <widget class="QMainWindow" name="ProductForm">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>480</width><height>630</height></rect>
+  </property>
+  <property name="windowTitle"><string>Товар</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="vl">
+    <property name="spacing"><number>12</number></property>
+    <property name="leftMargin"><number>20</number></property>
+    <property name="topMargin"><number>20</number></property>
+    <property name="rightMargin"><number>20</number></property>
+    <property name="bottomMargin"><number>20</number></property>
+    <item>
+     <widget class="QLabel" name="lbl_title">
+      <property name="text"><string>Добавить товар</string></property>
+      <property name="styleSheet"><string>font-size:18px;font-weight:bold;color:#1a1a2e;</string></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QFormLayout" name="fl">
+      <property name="spacing"><number>10</number></property>
+      <item row="0" column="0">
+       <widget class="QLabel"><property name="text"><string>Артикул *</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="le_article">
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel"><property name="text"><string>Название *</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="le_name">
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel"><property name="text"><string>Ед. измерения</string></property></widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLineEdit" name="le_count_ed">
+        <property name="text"><string>шт.</string></property>
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel"><property name="text"><string>Цена *</string></property></widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QSpinBox" name="sp_price">
+        <property name="maximum"><number>9999999</number></property>
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel"><property name="text"><string>Поставщик</string></property></widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QComboBox" name="cb_supplier">
+        <property name="editable"><bool>true</bool></property>
+        <property name="styleSheet"><string>padding:6px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="5" column="0">
+       <widget class="QLabel"><property name="text"><string>Производитель</string></property></widget>
+      </item>
+      <item row="5" column="1">
+       <widget class="QComboBox" name="cb_manufacturer">
+        <property name="editable"><bool>true</bool></property>
+        <property name="styleSheet"><string>padding:6px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="6" column="0">
+       <widget class="QLabel"><property name="text"><string>Категория</string></property></widget>
+      </item>
+      <item row="6" column="1">
+       <widget class="QComboBox" name="cb_category">
+        <property name="editable"><bool>true</bool></property>
+        <property name="styleSheet"><string>padding:6px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="7" column="0">
+       <widget class="QLabel"><property name="text"><string>Скидка (%)</string></property></widget>
+      </item>
+      <item row="7" column="1">
+       <widget class="QSpinBox" name="sp_discount">
+        <property name="maximum"><number>100</number></property>
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="8" column="0">
+       <widget class="QLabel"><property name="text"><string>Кол-во на складе</string></property></widget>
+      </item>
+      <item row="8" column="1">
+       <widget class="QSpinBox" name="sp_count">
+        <property name="maximum"><number>999999</number></property>
+        <property name="styleSheet"><string>padding:8px;border:1px solid #ddd;border-radius:6px;</string></property>
+       </widget>
+      </item>
+      <item row="9" column="0">
+       <widget class="QLabel"><property name="text"><string>Описание</string></property></widget>
+      </item>
+      <item row="9" column="1">
+       <widget class="QPlainTextEdit" name="pte_desc">
+        <property name="styleSheet"><string>border:1px solid #ddd;border-radius:6px;padding:4px;</string></property>
+        <property name="maximumHeight"><number>70</number></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout">
+      <property name="spacing"><number>10</number></property>
+      <item>
+       <widget class="QLabel" name="lbl_photo">
+        <property name="text"><string>Фото не выбрано</string></property>
+        <property name="styleSheet"><string>color:#888;font-size:12px;</string></property>
+       </widget>
+      </item>
+      <item>
+       <spacer>
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_photo">
+        <property name="text"><string>📷 Выбрать фото</string></property>
+        <property name="styleSheet"><string>background:#f5f6fa;border:1px solid #ddd;border-radius:6px;padding:8px;</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="lbl_err">
+      <property name="text"><string></string></property>
+      <property name="styleSheet"><string>color:#e74c3c;font-size:12px;</string></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout">
+      <property name="spacing"><number>10</number></property>
+      <item>
+       <widget class="QPushButton" name="btn_cancel">
+        <property name="text"><string>Отмена</string></property>
+        <property name="styleSheet"><string>background:white;border:1px solid #ddd;border-radius:6px;padding:10px 20px;</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_save">
+        <property name="text"><string>Сохранить</string></property>
+        <property name="styleSheet"><string>background:#1a1a2e;color:white;border-radius:6px;padding:10px 20px;font-weight:bold;</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+</ui>
